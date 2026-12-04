@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KhariSem — Logiciels de gestion et développement web</title>
-<meta name="description" content="Technologies KhariSem, entreprise canadienne de logiciels de gestion : Maasara Manager (huileries), Aqua'ERP (aquaculture), Sheetly et développement web.">
+<meta name="description" content="Technologies KhariSem, entreprise canadienne de logiciels de gestion : Maasara Manager (huileries), MaySoin (cabinets médicaux), Aqua'ERP (aquaculture), Sheetly et développement web.">
 <link rel="canonical" href="https://www.kharisem.com/">
 
 <!-- Aperçu quand le lien est partagé (Facebook, WhatsApp, LinkedIn) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KhariSem">
 <meta property="og:title" content="KhariSem — Logiciels de gestion et développement web">
-<meta property="og:description" content="Maasara Manager pour les huileries, Aqua'ERP pour l'aquaculture, Sheetly pour les rapports Excel, et applications web sur mesure.">
+<meta property="og:description" content="Maasara Manager pour les huileries, MaySoin pour les cabinets médicaux, Aqua'ERP pour l'aquaculture, Sheetly pour les rapports Excel, et applications web sur mesure.">
 <meta property="og:url" content="https://www.kharisem.com/">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:locale:alternate" content="en_CA">
@@ -31,6 +31,7 @@
   "knowsLanguage": ["fr", "en", "ar"],
   "owns": [
     { "@type": "SoftwareApplication", "name": "Maasara Manager", "url": "https://www.maasara.com/", "applicationCategory": "BusinessApplication" },
+    { "@type": "SoftwareApplication", "name": "MaySoin", "applicationCategory": "MedicalApplication" },
     { "@type": "SoftwareApplication", "name": "Sheetly", "url": "https://getsheetly.com/", "applicationCategory": "BusinessApplication" },
     { "@type": "SoftwareApplication", "name": "Aqua'ERP", "applicationCategory": "BusinessApplication" }
   ]
@@ -132,6 +133,8 @@ section{padding:104px 0}
 .product.p-maasara{--accent:#8E9A3F}
 .product.p-aqua{--accent:#2A7D96}
 .product.p-sheetly{--accent:#16A37F}
+.product.p-maysoin{--accent:#1d7a74}
+.p-maysoin .logo{background:#FFFFFF}
 .product .logo{width:88px;height:88px;border-radius:24px;background:var(--paper);display:flex;align-items:center;justify-content:center}
 .product .logo img{width:62px;height:62px}
 .p-maasara .logo{background:#FFFFFF}
@@ -215,6 +218,7 @@ details p{margin-top:12px;color:var(--muted)}
 .form-group.invalid input{border-color:var(--err);background:#FDF4F2}
 .choices.invalid .choice-card{border-color:#E3A69C}
 .choices .field-err{grid-column:1/-1;margin-top:0}
+.choice.wide{grid-column:1/-1}
 .form-msg{display:none;padding:14px 16px;border-radius:12px;font-weight:600}
 .form-msg.ok{display:block;background:#E7F1EE;color:var(--teal-dk)}
 .form-msg.err{display:block;background:#F8E6E3;color:#9B3226}
@@ -300,28 +304,28 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
         <span class="badge"><span aria-hidden="true">🌍</span><span data-fr="Équipe internationale" data-en="International team">Équipe internationale</span></span>
       </div>
       <h1 data-fr="Des logiciels clairs pour les métiers qui les utilisent" data-en="Clear software for the trades that use it">Des logiciels clairs pour les métiers qui les utilisent</h1>
-      <p class="hero-sub" data-fr="KhariSem conçoit des logiciels de gestion pour les huileries, l'aquaculture et les indépendants, en partant de la réalité du terrain. Nous développons aussi des applications web sur mesure." data-en="KhariSem builds management software for olive mills, fish farms and independent professionals, starting from how the work is really done. We also build custom web applications.">KhariSem conçoit des logiciels de gestion pour les huileries, l'aquaculture et les indépendants, en partant de la réalité du terrain. Nous développons aussi des applications web sur mesure.</p>
+      <p class="hero-sub" data-fr="KhariSem conçoit des logiciels de gestion pour les huileries, les cabinets médicaux, l'aquaculture et les indépendants, en partant de la réalité du terrain. Nous développons aussi des applications web sur mesure." data-en="KhariSem builds management software for olive mills, medical practices, fish farms and independent professionals, starting from how the work is really done. We also build custom web applications.">KhariSem conçoit des logiciels de gestion pour les huileries, les cabinets médicaux, l'aquaculture et les indépendants, en partant de la réalité du terrain. Nous développons aussi des applications web sur mesure.</p>
       <div class="actions">
         <a href="#produits" class="btn primary" data-fr="Découvrir nos produits" data-en="Discover our products">Découvrir nos produits</a>
         <a href="#contact" class="btn ghost" data-fr="Demander un devis" data-en="Request a quote">Demander un devis</a>
       </div>
     </div>
 
-    <div class="graph" aria-label="KhariSem et ses produits : Maasara Manager, Aqua'ERP et Sheetly">
+    <div class="graph" aria-label="KhariSem et ses produits : Maasara Manager, MaySoin, Aqua'ERP et Sheetly">
       <svg viewBox="0 0 520 468" aria-hidden="true">
         <!-- liens entre KhariSem (centre) et chaque produit -->
         <path class="edge" style="--len:220;animation-delay:.15s" d="M260 234 C210 200 160 160 120 104"/>
         <path class="edge" style="--len:220;animation-delay:.3s"  d="M260 234 C320 200 360 150 404 120"/>
         <path class="edge" style="--len:200;animation-delay:.45s" d="M260 234 C290 290 330 330 372 372"/>
         <path class="edge" style="--len:180;animation-delay:.6s"  d="M260 234 C220 280 160 320 112 360"/>
+        <path class="edge" style="--len:190;animation-delay:.38s" d="M260 234 C252 170 266 110 260 48"/>
         <!-- liens discrets entre produits -->
-        <path class="edge faint" d="M120 104 C220 60 320 70 404 120"/>
         <path class="edge faint" d="M404 120 C450 220 430 300 372 372"/>
         <path class="edge faint" d="M112 360 C70 260 80 170 120 104"/>
         <circle class="dot" cx="60"  cy="230" r="3"   style="animation-delay:1.2s"/>
         <circle class="dot" cx="470" cy="250" r="2.5" style="animation-delay:1.3s"/>
         <circle class="dot" cx="250" cy="440" r="3"   style="animation-delay:1.4s"/>
-        <circle class="dot" cx="270" cy="40"  r="2.5" style="animation-delay:1.5s"/>
+        <circle class="dot" cx="330" cy="30"  r="2.5" style="animation-delay:1.5s"/>
       </svg>
       <div class="node center" style="left:50%;top:50%;animation-delay:0s">
         <span class="node-ico"><img src="images/kharisem-logo.svg" alt=""></span>
@@ -329,6 +333,10 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
       <a class="node" href="https://www.maasara.com" target="_blank" rel="noopener" style="left:23%;top:22%;animation-delay:.55s">
         <span class="node-ico"><img src="images/maasara-icon.svg" alt=""></span>
         <b>Maasara Manager</b><small data-fr="Huileries" data-en="Olive mills">Huileries</small>
+      </a>
+      <a class="node demo-link" href="#contact" data-produit="MaySoin" style="left:50%;top:10%;animation-delay:.62s">
+        <span class="node-ico"><img src="images/maysoin-icon.svg" alt=""></span>
+        <b>MaySoin</b><small data-fr="Cabinets médicaux" data-en="Medical practices">Cabinets médicaux</small>
       </a>
       <a class="node demo-link" href="#contact" data-produit="Aqua'ERP" style="left:78%;top:26%;animation-delay:.7s">
         <span class="node-ico"><img class="full" src="images/aquaerp-icon.svg" alt=""></span>
@@ -350,7 +358,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
 <section id="produits">
   <div class="wrap">
     <div class="sec-head">
-      <h2 data-fr="Trois logiciels, un même souci du métier" data-en="Three products, the same focus on the trade">Trois logiciels, un même souci du métier</h2>
+      <h2 data-fr="Quatre logiciels, un même souci du métier" data-en="Four products, the same focus on the trade">Quatre logiciels, un même souci du métier</h2>
       <p data-fr="Chaque produit parle le langage de ses utilisateurs et fonctionne avec leurs vraies contraintes." data-en="Each product speaks its users' language and works within their real constraints.">Chaque produit parle le langage de ses utilisateurs et fonctionne avec leurs vraies contraintes.</p>
     </div>
 
@@ -369,6 +377,22 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
         <div class="p-actions">
           <a class="btn primary demo-link" href="#contact" data-produit="Maasara Manager" data-fr="Demander une démo" data-en="Request a demo">Demander une démo</a>
           <a class="btn line" href="https://www.maasara.com" target="_blank" rel="noopener" data-fr="Visiter le site" data-en="Visit the website">Visiter le site</a>
+        </div>
+      </article>
+
+      <article class="product p-maysoin">
+        <div class="logo"><img src="images/maysoin-icon.svg" alt="Logo MaySoin"></div>
+        <div>
+          <span class="p-for" data-fr="Pour les cabinets médicaux" data-en="For medical practices">Pour les cabinets médicaux</span>
+          <h3>MaySoin</h3>
+          <p data-fr="Salle d'attente avec écran TV qui appelle les patients, dossiers patients, ordonnances, certificats, rendez-vous et caisse. Sur PC, tablette et téléphone." data-en="Waiting room with a TV screen that calls patients, patient records, prescriptions, certificates, appointments and billing. On PC, tablet and phone.">Salle d'attente avec écran TV qui appelle les patients, dossiers patients, ordonnances, certificats, rendez-vous et caisse. Sur PC, tablette et téléphone.</p>
+          <div class="chips">
+            <span class="chip" data-fr="Écran TV pour la salle d'attente" data-en="Waiting-room TV screen">Écran TV pour la salle d'attente</span>
+            <span class="chip" data-fr="Installé au cabinet ou en ligne" data-en="Installed on site or online">Installé au cabinet ou en ligne</span>
+          </div>
+        </div>
+        <div class="p-actions">
+          <a class="btn primary demo-link" href="#contact" data-produit="MaySoin" data-fr="Demander une démo" data-en="Request a demo">Demander une démo</a>
         </div>
       </article>
 
@@ -462,7 +486,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
     <div>
       <details>
         <summary data-fr="Puis-je essayer les produits avant de m'engager ?" data-en="Can I try the products before committing?">Puis-je essayer les produits avant de m'engager ?</summary>
-        <p data-fr="Oui. Une démonstration est possible sur demande pour Maasara Manager comme pour Aqua'ERP. Sheetly est accessible gratuitement pendant sa phase bêta." data-en="Yes. A demo is available on request for both Maasara Manager and Aqua'ERP. Sheetly is free during its beta.">Oui. Une démonstration est possible sur demande pour Maasara Manager comme pour Aqua'ERP. Sheetly est accessible gratuitement pendant sa phase bêta.</p>
+        <p data-fr="Oui. Une démonstration est possible sur demande pour Maasara Manager, MaySoin et Aqua'ERP. Sheetly est accessible gratuitement pendant sa phase bêta." data-en="Yes. A demo is available on request for Maasara Manager, MaySoin and Aqua'ERP. Sheetly is free during its beta.">Oui. Une démonstration est possible sur demande pour Maasara Manager, MaySoin et Aqua'ERP. Sheetly est accessible gratuitement pendant sa phase bêta.</p>
       </details>
       <details>
         <summary data-fr="Comment obtenir un devis ?" data-en="How do I get a quote?">Comment obtenir un devis ?</summary>
@@ -508,9 +532,10 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:40px 0;font-si
           <fieldset class="choices">
             <legend class="req" data-fr="Quel logiciel vous intéresse ?" data-en="Which software are you interested in?">Quel logiciel vous intéresse ?</legend>
             <label class="choice"><input type="radio" name="Produit" value="Maasara Manager" required><span class="choice-card"><img src="images/maasara-icon.svg" alt=""><span><b>Maasara Manager</b><small data-fr="Huileries" data-en="Olive mills">Huileries</small></span></span></label>
+            <label class="choice"><input type="radio" name="Produit" value="MaySoin"><span class="choice-card"><img src="images/maysoin-icon.svg" alt=""><span><b>MaySoin</b><small data-fr="Cabinets médicaux" data-en="Medical practices">Cabinets médicaux</small></span></span></label>
             <label class="choice"><input type="radio" name="Produit" value="Aqua'ERP"><span class="choice-card"><img src="images/aquaerp-icon.svg" alt=""><span><b>Aqua'ERP</b><small data-fr="Aquaculture" data-en="Aquaculture">Aquaculture</small></span></span></label>
             <label class="choice"><input type="radio" name="Produit" value="Sheetly"><span class="choice-card"><img src="images/sheetly-icon.svg" alt=""><span><b>Sheetly</b><small data-fr="Rapports Excel" data-en="Excel reports">Rapports Excel</small></span></span></label>
-            <label class="choice"><input type="radio" name="Produit" value="Projet sur mesure"><span class="choice-card"><span class="ci" aria-hidden="true">🛠️</span><span><b data-fr="Projet sur mesure" data-en="Custom project">Projet sur mesure</b><small data-fr="Application web" data-en="Web application">Application web</small></span></span></label>
+            <label class="choice wide"><input type="radio" name="Produit" value="Projet sur mesure"><span class="choice-card"><span class="ci" aria-hidden="true">🛠️</span><span><b data-fr="Projet sur mesure" data-en="Custom project">Projet sur mesure</b><small data-fr="Application web" data-en="Web application">Application web</small></span></span></label>
           </fieldset>
 
           <div class="form-row">

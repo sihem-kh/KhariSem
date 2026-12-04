@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#5dbdb6"/>
+      <stop offset="1" stop-color="#16736d"/>
+    </linearGradient>
+    <linearGradient id="fe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4f5f3"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <!-- croix en contour -->
+  <path d="M206 50h100a12 12 0 0 1 12 12v124h124a12 12 0 0 1 12 12v116a12 12 0 0 1-12 12H318v124a12 12 0 0 1-12 12H206a12 12 0 0 1-12-12V326H70a12 12 0 0 1-12-12V198a12 12 0 0 1 12-12h124V62a12 12 0 0 1 12-12z"
+        fill="none" stroke="url(#t)" stroke-width="30" stroke-linejoin="round"/>
+  <!-- feuille (cache le bras gauche) -->
+  <path d="M236 318C140 320 62 250 52 150 48 110 54 70 66 40c64 30 124 70 154 130 24 48 30 100 16 148z"
+        fill="url(#fe)" stroke="url(#t)" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M226 300C200 230 146 140 84 76" fill="none" stroke="url(#t)" stroke-width="20" stroke-linecap="round"/>
+  <!-- battement de cœur -->
+  <path d="M232 300h28l22-86 32 150 28-108 18 44h50" fill="none" stroke="url(#t)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
